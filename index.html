@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mirai Hane - Diseño que respira</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portafolio minimalista de inspiración japonesa de Mirai Hane, diseñadora de identidad visual y branding. Descubre un enfoque de diseño tranquilo, poético y centrado en el ser humano." />
+    <meta name="keywords" content="diseño de identidad visual, branding, diseño minimalista, inspiración japonesa, diseño poético, Mirai Hane, portafolio de diseño, diseño gráfico, identidad de marca" />
+    <meta name="author" content="Mirai Hane" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mirai Hane - Diseño que respira" />
+    <meta property="og:description" content="Portafolio minimalista de inspiración japonesa de Mirai Hane, diseñadora de identidad visual y branding. Descubre un enfoque de diseño tranquilo, poético y centrado en el ser humano." />
+    <meta property="og:image" content="https://picsum.photos/seed/miraihane/1200/630" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Mirai Hane - Diseño que respira" />
+    <meta property="twitter:description" content="Portafolio minimalista de inspiración japonesa de Mirai Hane, diseñadora de identidad visual y branding. Descubre un enfoque de diseño tranquilo, poético y centrado en el ser humano." />
+    <meta property="twitter:image" content="https://picsum.photos/seed/miraihane/1200/630" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in {
+        animation: fadeIn 1.5s ease-out forwards;
+      }
+      .animate-fade-in-up {
+        animation: fadeInUp 1s ease-out forwards;
+        opacity: 0;
+      }
+      .animation-delay-200 { animation-delay: 200ms; }
+      .animation-delay-400 { animation-delay: 400ms; }
+      .animation-delay-600 { animation-delay: 600ms; }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'ivory': '#FAF8F5',
+              'warm-black': '#2a2a2a',
+              'warm-neutral': '#D3CFC6',
+              'soft-gold': '#B09A7E',
+            },
+            fontFamily: {
+              'serif': ['Cormorant Garamond', 'serif'],
+              'sans': ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    
+    <!-- Botpress Chatbot -->
+    <script src="https://cdn.botpress.cloud/webchat/v3.4/inject.js"></script>
+    <script src="https://files.bpcontent.cloud/2025/12/02/20/20251202200659-147QP3DV.js" defer></script>
+  </body>
+</html>
